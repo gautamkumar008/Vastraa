@@ -1,0 +1,156 @@
+.offices-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.offices-hero {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #090808;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+  border-radius: 15px;
+  margin-bottom: 50px;
+  padding: 0 20px;
+}
+
+.offices-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.offices-hero p {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .offices-hero {
+    height: 300px;
+  }
+
+  .offices-hero h1 {
+    font-size: 2rem;
+  }
+
+  .offices-hero p {
+    font-size: 1rem;
+  }
+}
+
+
+/* Branch Cards */
+.branches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+
+.branch-card {
+  flex: 1 1 300px;
+  max-width: 350px;
+  background: #f8f9fa;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.branch-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.branch-image img {
+  width: 100%;
+  display: block;
+  border-bottom: 1px solid #ddd;
+  transition: transform 0.3s ease;
+}
+
+.branch-image img:hover {
+  transform: scale(1.05);
+}
+
+.branch-info {
+  padding: 20px;
+}
+
+.branch-info h2 {
+  color: #28a745;
+  margin-bottom: 15px;
+}
+
+.branch-info p {
+  margin-bottom: 10px;
+}
+
+/* Join Us Section */
+.join-us {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f0f8ff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.join-us h2 {
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.join-us p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.btn-apply {
+  padding: 12px 30px;
+  border-radius: 50px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-apply:hover {
+  background-color: #0056b3;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .branches {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .branch-card {
+    max-width: 100%;
+  }
+
+  .join-us p {
+    font-size: 1rem;
+  }
+}

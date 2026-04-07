@@ -1,0 +1,134 @@
+/* General styles */
+.company-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+  line-height: 1.6;
+}
+
+/* Sections styling */
+section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 70px;
+  padding: 20px;
+}
+
+/* Text and image layout */
+section .text {
+  flex: 1;
+  min-width: 280px;
+}
+
+section .text h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #28a745;
+}
+
+section .text p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+section .image {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+section .image img {
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section .image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Join Section */
+.join {
+  text-align: center;
+  background: #f0f8ff;
+  padding: 50px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.join .btn {
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: #fff;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+.join .btn:hover {
+  background-color: #0056b3;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Values Section */
+.values {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.values .card {
+  flex: 1;
+  min-width: 250px;
+  padding: 25px;
+  text-align: center;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #ffffff, #f8f9fa);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.values .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.values .card h3 {
+  margin-bottom: 15px;
+  color: #28a745;
+  font-size: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  section {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  section .text h2 {
+    font-size: 1.7rem;
+  }
+  
+  section .text p {
+    font-size: 1rem;
+  }
+  
+  .join .btn {
+    width: 80%;
+  }
+}

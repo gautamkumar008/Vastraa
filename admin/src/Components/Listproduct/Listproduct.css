@@ -1,0 +1,83 @@
+.listproduct {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 95%;
+    max-width: 1200px;
+    height: 740px;            /* fixed container height */
+    padding: 20px;
+    margin: 30px auto;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.listproduct-fromat-main {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr 1fr 1fr 1fr; /* grid columns like table */
+    gap: 10px;
+    width: 100%;
+    padding: 10px 0;
+    color: #454545;
+    font-size: 15px;
+    font-weight: 600;
+    border-bottom: 2px solid #e0e0e0;
+    position: sticky;       /* ✅ header stays on top */
+    top: 0;
+    background: white;
+    z-index: 1;
+}
+
+.listproduct-format {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    padding: 10px 0;
+}
+
+.listproduct-product-icon {
+    height: 60px;
+    width: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.listproduct-remove-icon {
+    cursor: pointer;
+    margin: auto;
+    height: 24px;
+    width: 24px;
+    transition: transform 0.2s;
+}
+
+.listproduct-remove-icon:hover {
+    transform: scale(1.1);
+}
+
+.listproduct-allproducts {
+    width: 100%;
+    flex: 1;                      /* take remaining space */
+    overflow-y: auto;             /* ✅ scroll only product rows */
+    margin-top: 10px;
+}
+
+.listproduct-allproducts hr {
+    border: none;
+    border-top: 1px solid #eaeaea;
+    margin: 0;
+}
+
+/* Optional: responsive tweaks */
+@media (max-width: 768px) {
+    .listproduct-fromat-main,
+    .listproduct-format {
+        grid-template-columns: 2fr 3fr 1fr 1fr 0.5fr 0.5fr;
+        font-size: 14px;
+    }
+    .listproduct-product-icon {
+        height: 50px;
+        width: 50px;
+    }
+}

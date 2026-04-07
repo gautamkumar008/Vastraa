@@ -1,0 +1,206 @@
+.listorders {
+  width: 95%;
+  max-width: 1200px;
+  margin: 30px auto;
+  font-family: 'Arial', sans-serif;
+}
+
+.listorders h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Scrollable table container */
+.listorders-table-container {
+  max-height: 600px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Table base */
+.listorders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Header */
+.listorders-table thead tr {
+  background-color: #007a02;
+  color: white;
+  text-align: left;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.listorders-table th,
+.listorders-table td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+/* Address section */
+.listorders-address {
+  line-height: 1.5;
+  font-size: 13.5px;
+  color: #333;
+}
+
+.listorders-address strong {
+  color: #007a02;
+  font-size: 14px;
+}
+
+/* Product container */
+.listorders-products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.listorders-product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100px;
+  text-align: center;
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 6px;
+  transition: transform 0.2s ease;
+}
+
+.listorders-product:hover {
+  transform: scale(1.05);
+}
+
+.listorders-product img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  margin-bottom: 5px;
+  border-radius: 6px;
+}
+
+.listorders-product p {
+  margin: 2px 0;
+  font-size: 12px;
+  color: #555;
+}
+
+/* Status-based row colors */
+.listorders-table tr.confirmed {
+  background-color: #e8f9ee; /* light green */
+}
+
+.listorders-table tr.not-confirmed {
+  background-color: #fef3f3; /* light red */
+}
+
+/* Buttons */
+.listorders-table button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.listorders-table button:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.listorders-table button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.listorders-table button:not(.delete-btn) {
+  background-color: #007a02;
+  color: #fff;
+}
+
+.delete-btn {
+  margin-left: 8px;
+  background-color: #e74c3c;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  .listorders-table th,
+  .listorders-table td {
+    padding: 8px 10px;
+  }
+
+  .listorders-product {
+    width: 80px;
+  }
+
+  .listorders-product img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .listorders-table,
+  .listorders-table thead,
+  .listorders-table tbody,
+  .listorders-table th,
+  .listorders-table td,
+  .listorders-table tr {
+    display: block;
+  }
+
+  .listorders-table tr {
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  .listorders-table td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+    border: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  .listorders-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    width: 45%;
+    font-weight: bold;
+    text-align: left;
+    color: #007a02;
+  }
+
+  .listorders-table th {
+    display: none;
+  }
+
+  .listorders-address {
+    font-size: 13px;
+  }
+
+  .listorders-products {
+    justify-content: flex-start;
+  }
+}

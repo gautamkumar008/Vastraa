@@ -1,0 +1,176 @@
+/* 🎨 General Page Styling */
+.profile-page {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  color: #2d3436;
+  background: linear-gradient(135deg, #f5f7fa, #e8ecf1);
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.05);
+}
+
+/* 🧍‍♂️ Profile Heading */
+.profile-page h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1a73e8;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-bottom: 3px solid #1a73e8;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* 📇 User Details Card */
+.profile-details {
+  background: #ffffff;
+  border: none;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-details:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.profile-details h4 {
+  font-weight: 600;
+  color: #007bff;
+  border-left: 5px solid #007bff;
+  padding-left: 10px;
+  margin-bottom: 20px;
+}
+
+.profile-details p {
+  font-size: 1rem;
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+.profile-details strong {
+  color: #333;
+}
+
+/* 🛍 Orders Section */
+.user-orders {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.user-orders h4 {
+  font-weight: 600;
+  color: #28a745;
+  border-left: 5px solid #28a745;
+  padding-left: 10px;
+  margin-bottom: 25px;
+}
+
+/* 🧾 Each Order Card */
+.order-card {
+  background: #f9fbfc;
+  border: 1px solid #e0e6ed;
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.order-card:hover {
+  transform: scale(1.01);
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.order-card h5 {
+  color: #1a237e;
+  font-weight: 600;
+}
+
+.order-card p {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.order-card strong {
+  color: #000;
+}
+
+/* 🧺 Product List */
+.orders-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.orders-list li {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px dashed #dee2e6;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.orders-list li:last-child {
+  border-bottom: none;
+}
+
+.orders-list img {
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* 🏠 Address Section */
+.order-card h6 {
+  margin-top: 15px;
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+.order-card p {
+  margin-bottom: 8px;
+}
+
+/* ⏳ Loading and Empty State */
+p {
+  font-size: 1rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-success {
+  color: #28a745 !important;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .profile-page {
+    padding: 10px;
+  }
+
+  .profile-details,
+  .user-orders {
+    padding: 15px;
+  }
+
+  .order-card {
+    padding: 15px;
+  }
+
+  .orders-list img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .profile-page h1 {
+    font-size: 1.6rem;
+  }
+}

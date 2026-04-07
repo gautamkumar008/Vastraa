@@ -1,0 +1,196 @@
+/* 🌟 MAIN CONTAINER */
+.checkout-page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+  background-color: #f8f9fb;
+  border-radius: 12px;
+}
+
+/* 🧾 TITLE */
+.checkout-page h2 {
+  text-align: center;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ============================= */
+/* 🛍 CART SUMMARY TABLE */
+/* ============================= */
+.cart-summary {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.cart-summary h4 {
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 8px;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.cart-table thead {
+  background-color: #f1f3f6;
+}
+
+.cart-table th,
+.cart-table td {
+  text-align: center;
+  padding: 12px 10px;
+  border: 1px solid #e1e1e1;
+  font-size: 14px;
+  color: #333;
+}
+
+.cart-table th {
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.product-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  object-fit: cover;
+}
+
+.cart-table tr:hover {
+  background-color: #fafafa;
+}
+
+/* 🧮 TOTAL SECTION */
+.total-section {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.total-section h5 {
+  font-weight: 700;
+  color: #111;
+}
+
+.total-section span {
+  color: #007bff;
+}
+
+/* ============================= */
+/* 🏠 SHIPPING DETAILS FORM */
+/* ============================= */
+.checkout-form {
+  background: #fff;
+  padding: 35px 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.checkout-form h4 {
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+/* Line-by-Line Inputs */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px; /* More gap between fields */
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f1f1f1; /* Soft separator like Gucci forms */
+}
+
+.form-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 15px;
+  margin-bottom: 8px;
+  letter-spacing: 0.3px;
+}
+
+.form-control,
+.form-select {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 12px 14px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+}
+
+/* Focus effect */
+.form-control:focus,
+.form-select:focus {
+  border-color: #111;
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+}
+
+/* Add smooth spacing and line separation for visual appeal */
+.checkout-form .form-group:last-child {
+  border-bottom: none;
+}
+
+/* ============================= */
+/* 💳 PAYMENT SECTION */
+/* ============================= */
+.checkout-form select.form-select {
+  margin-top: 5px;
+}
+
+.checkout-form .mt-4 {
+  margin-top: 25px !important;
+}
+
+.checkout-form button {
+  margin-top: 25px;
+}
+
+/* Button */
+button.btn-dark {
+  background-color: #111;
+  border: none;
+  border-radius: 10px;
+  padding: 14px;
+  width: 100%;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 0.6px;
+  transition: all 0.3s ease;
+}
+
+button.btn-dark:hover {
+  background-color: #333;
+  transform: scale(1.03);
+}
+
+/* ============================= */
+/* 📱 RESPONSIVE */
+/* ============================= */
+@media (max-width: 768px) {
+  .checkout-form {
+    padding: 25px 20px;
+  }
+
+  .form-label {
+    font-size: 14px;
+  }
+
+  .form-control {
+    padding: 10px 12px;
+  }
+}

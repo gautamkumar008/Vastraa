@@ -1,0 +1,34 @@
+.relatedproducts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.relatedproducts h1 {
+  color: #171717;
+  font-size: 42px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.relatedproducts hr {
+  width: 160px;
+  height: 4px;
+  border-radius: 6px;
+  background-color: #252525;
+  border: none;
+}
+
+.relatedproduct-item {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  width: 100%;
+  max-width: 1400px;
+  margin-top: 40px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
